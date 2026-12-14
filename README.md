@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Saksham-Palmia/leetcode-questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Saksham-Palmia/leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
@@ -26,4 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Saksham-Palmia/leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Saksham-Palmia/leetcode-questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Saksham-Palmia/leetcode-questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
